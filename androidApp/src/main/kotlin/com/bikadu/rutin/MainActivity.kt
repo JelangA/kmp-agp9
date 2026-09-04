@@ -1,25 +1,27 @@
 package com.bikadu.rutin
 
+import android.annotation.SuppressLint
+import android.app.Activity
 import android.os.Bundle
-import androidx.activity.ComponentActivity
-import androidx.activity.compose.setContent
-import androidx.activity.enableEdgeToEdge
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.tooling.preview.Preview
+import android.webkit.WebView
+import android.webkit.WebViewClient
+import android.widget.FrameLayout
 
-class MainActivity : ComponentActivity() {
+class MainActivity : Activity() {
+    @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
-        enableEdgeToEdge()
         super.onCreate(savedInstanceState)
 
-        setContent {
-            App()
+        val webView = WebView(this).apply {
+            layoutParams = FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT,
+                FrameLayout.LayoutParams.MATCH_PARENT
+            )
+            webViewClient = WebViewClient()
+            settings.javaScriptEnabled = true
+            loadUrl("https://kai-ibp.tikukur13.com")
         }
-    }
-}
 
-@Preview
-@Composable
-fun AppAndroidPreview() {
-    App()
+        setContentView(webView)
+    }
 }
