@@ -1,8 +1,10 @@
 plugins {
     alias(libs.plugins.androidApplication)
+    alias(libs.plugins.composeCompiler)
 }
 
 dependencies {
+    implementation(projects.composeApp)
     implementation(libs.androidx.activity.compose)
 }
 
