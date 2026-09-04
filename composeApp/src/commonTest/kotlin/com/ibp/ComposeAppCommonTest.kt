@@ -1,4 +1,4 @@
-package com.bikadu.rutin
+package com.ibp
 
 import kotlin.test.Test
 import kotlin.test.assertEquals

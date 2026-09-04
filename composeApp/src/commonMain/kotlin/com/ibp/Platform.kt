@@ -1,4 +1,4 @@
-package com.bikadu.rutin
+package com.ibp
 
 interface Platform {
     val name: String

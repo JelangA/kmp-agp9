@@ -1,4 +1,4 @@
-package com.bikadu.rutin
+package com.ibp
 
 import android.os.Build
 

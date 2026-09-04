@@ -7,11 +7,11 @@ dependencies {
 }
 
 android {
-    namespace = "com.bikadu.rutin"
+    namespace = "com.ibp"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
 
     defaultConfig {
-        applicationId = "com.bikadu.rutin"
+        applicationId = "com.ibp"
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         versionCode = 1

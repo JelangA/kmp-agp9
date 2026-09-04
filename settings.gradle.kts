@@ -1,4 +1,4 @@
-rootProject.name = "Rutin"
+rootProject.name = "ibp-mobile"
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 
 pluginManagement {

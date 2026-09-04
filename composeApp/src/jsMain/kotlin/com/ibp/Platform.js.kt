@@ -1,4 +1,4 @@
-package com.bikadu.rutin
+package com.ibp
 
 class JsPlatform: Platform {
     override val name: String = "Web with Kotlin/JS"

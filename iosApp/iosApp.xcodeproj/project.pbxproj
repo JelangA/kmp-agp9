@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		C3F6AD28BDF7582E6D7A5E0F /* Rutin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Rutin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C3F6AD28BDF7582E6D7A5E0F /* IBPMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IBPMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -59,7 +59,7 @@
 		678B619A169A81CE3A84A336 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C3F6AD28BDF7582E6D7A5E0F /* Rutin.app */,
+				C3F6AD28BDF7582E6D7A5E0F /* IBPMobile.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -87,7 +87,7 @@
 			packageProductDependencies = (
 			);
 			productName = iosApp;
-			productReference = C3F6AD28BDF7582E6D7A5E0F /* Rutin.app */;
+			productReference = C3F6AD28BDF7582E6D7A5E0F /* IBPMobile.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */

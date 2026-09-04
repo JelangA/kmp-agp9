@@ -1,4 +1,4 @@
-package com.bikadu.rutin
+package com.ibp
 
 class Greeting {
     private val platform = getPlatform()

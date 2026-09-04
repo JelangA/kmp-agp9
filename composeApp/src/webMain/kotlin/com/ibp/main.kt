@@ -1,4 +1,4 @@
-package com.bikadu.rutin
+package com.ibp
 
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.window.ComposeViewport

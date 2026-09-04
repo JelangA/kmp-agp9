@@ -12,7 +12,7 @@ plugins {
 
 kotlin {
     androidLibrary {
-        namespace = "compose.bikadu.rutin.composeappliblary"
+        namespace = "com.ibp.composeapplibrary"
         compileSdk = libs.versions.android.compileSdk.get().toInt()
 
         compilerOptions {
@@ -76,13 +76,17 @@ dependencies {
     androidRuntimeClasspath(libs.compose.uiTooling)
 }
 
+compose.resources {
+    packageOfResClass = "com.ibp.generated.resources"
+}
+
 compose.desktop {
     application {
-        mainClass = "com.bikadu.rutin.MainKt"
+        mainClass = "com.ibp.MainKt"
 
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
-            packageName = "com.bikadu.rutin"
+            packageName = "com.ibp"
             packageVersion = "1.0.0"
         }
     }

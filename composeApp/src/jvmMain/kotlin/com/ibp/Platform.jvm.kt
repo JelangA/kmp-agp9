@@ -1,4 +1,4 @@
-package com.bikadu.rutin
+package com.ibp
 
 class JVMPlatform: Platform {
     override val name: String = "Java ${System.getProperty("java.version")}"

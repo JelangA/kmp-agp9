@@ -1,4 +1,4 @@
-package com.bikadu.rutin
+package com.ibp
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.Image
@@ -16,8 +16,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import org.jetbrains.compose.resources.painterResource
 
-import rutin.composeapp.generated.resources.Res
-import rutin.composeapp.generated.resources.compose_multiplatform
+import com.ibp.generated.resources.Res
+import com.ibp.generated.resources.compose_multiplatform
 
 @Composable
 @Preview
