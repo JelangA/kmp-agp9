@@ -2,6 +2,10 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
+dependencies {
+    implementation(libs.androidx.activity.compose)
+}
+
 android {
     namespace = "com.bikadu.rutin"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
